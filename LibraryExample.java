@@ -1,5 +1,3 @@
-// Demonstrates Dependency Inversion Principle and SOLID-friendly library borrowing.
-
 interface LibraryResource {
     String getTitle();
     void borrow(String borrowerName);
@@ -113,7 +111,6 @@ class InternetAccess implements LibraryResource {
     }
 }
 
-// Future resource type can be added without changing Student.
 class AudioBook implements LibraryResource {
     private final String title;
 
